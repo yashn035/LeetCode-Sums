@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/yashn035/LeetCode-Sums/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/yashn035/LeetCode-Sums/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/yashn035/LeetCode-Sums/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/yashn035/LeetCode-Sums/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/yashn035/LeetCode-Sums/tree/master/0680-valid-palindrome-ii) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashn035/LeetCode-Sums/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/yashn035/LeetCode-Sums/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/yashn035/LeetCode-Sums/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/yashn035/LeetCode-Sums/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/yashn035/LeetCode-Sums/tree/master/0680-valid-palindrome-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/yashn035/LeetCode-Sums/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/yashn035/LeetCode-Sums/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yashn035/LeetCode-Sums/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/yashn035/LeetCode-Sums/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/yashn035/LeetCode-Sums/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
