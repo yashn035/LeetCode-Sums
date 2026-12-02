@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/yashn035/LeetCode-Sums/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/yashn035/LeetCode-Sums/tree/master/0015-3sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/yashn035/LeetCode-Sums/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/yashn035/LeetCode-Sums/tree/master/0027-remove-element) |
 | [0041-first-missing-positive](https://github.com/yashn035/LeetCode-Sums/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/yashn035/LeetCode-Sums/tree/master/0053-maximum-subarray) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/yashn035/LeetCode-Sums/tree/master/0015-3sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/yashn035/LeetCode-Sums/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/yashn035/LeetCode-Sums/tree/master/0027-remove-element) |
 | [0086-partition-list](https://github.com/yashn035/LeetCode-Sums/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/yashn035/LeetCode-Sums/tree/master/0125-valid-palindrome) |
