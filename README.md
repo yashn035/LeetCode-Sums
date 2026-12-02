@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/yashn035/LeetCode-Sums/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/yashn035/LeetCode-Sums/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/yashn035/LeetCode-Sums/tree/master/0217-contains-duplicate) |
+| [0387-first-unique-character-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0387-first-unique-character-in-a-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashn035/LeetCode-Sums/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Two Pointers
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/yashn035/LeetCode-Sums/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/yashn035/LeetCode-Sums/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/yashn035/LeetCode-Sums/tree/master/0443-string-compression) |
 | [0680-valid-palindrome-ii](https://github.com/yashn035/LeetCode-Sums/tree/master/0680-valid-palindrome-ii) |
@@ -183,4 +185,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/yashn035/LeetCode-Sums/tree/master/0509-fibonacci-number) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
