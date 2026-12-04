@@ -1,27 +1,24 @@
 class Solution {
 
-    public int[] twoSum(int[] arr, int target) {
+    public int[] twoSum(int[] numbers, int target) {
 
-        int i = 0;
-        int j = arr.length - 1;
+     int left = 0 ;
+     int right = numbers.length - 1;
 
-        while(i < j) {
- 
-            int sum = arr[i] + arr[j];
+     while(left < right){
+        int sum = numbers[left] + numbers[right];
 
-            if(sum < target) {
-                i++;
-            }
-
-            else if(sum > target) {
-                j--;
-            }
-
-            else {
-                return new int[]{i + 1, j + 1};
-            }
+        if(sum == target ){
+            return new int []{left+1 , right+1};
         }
 
-        return new int[]{};
-    }
+        else if (sum < target){
+            left++ ;
+        }
+        else{
+            right--;
+        }
+     }
+     return new int[]{-1,-1};
+}
 }
