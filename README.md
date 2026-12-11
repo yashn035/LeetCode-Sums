@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/yashn035/LeetCode-Sums/tree/master/1480-running-sum-of-1d-array) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashn035/LeetCode-Sums/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/yashn035/LeetCode-Sums/tree/master/1732-find-the-highest-altitude) |
+| [1920-build-array-from-permutation](https://github.com/yashn035/LeetCode-Sums/tree/master/1920-build-array-from-permutation) |
 ## Binary Search
 |  |
 | ------- |
@@ -209,4 +210,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/yashn035/LeetCode-Sums/tree/master/0175-combine-two-tables) |
+## Simulation
+|  |
+| ------- |
+| [1920-build-array-from-permutation](https://github.com/yashn035/LeetCode-Sums/tree/master/1920-build-array-from-permutation) |
 <!---LeetCode Topics End-->
