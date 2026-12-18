@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/yashn035/LeetCode-Sums/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/yashn035/LeetCode-Sums/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/yashn035/LeetCode-Sums/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/yashn035/LeetCode-Sums/tree/master/0704-binary-search) |
 | [0918-maximum-sum-circular-subarray](https://github.com/yashn035/LeetCode-Sums/tree/master/0918-maximum-sum-circular-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/yashn035/LeetCode-Sums/tree/master/1004-max-consecutive-ones-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/yashn035/LeetCode-Sums/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashn035/LeetCode-Sums/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/yashn035/LeetCode-Sums/tree/master/0209-minimum-size-subarray-sum) |
+| [0704-binary-search](https://github.com/yashn035/LeetCode-Sums/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/yashn035/LeetCode-Sums/tree/master/1004-max-consecutive-ones-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/yashn035/LeetCode-Sums/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Sliding Window
