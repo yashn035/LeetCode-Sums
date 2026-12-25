@@ -20,9 +20,6 @@ class Solution {
         }
         higherHead.next = null;
         smallHead.next = higher.next ;
-
-return small.next;
-
-        
+return small.next;       
     }
 }
