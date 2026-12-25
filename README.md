@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/yashn035/LeetCode-Sums/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/yashn035/LeetCode-Sums/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashn035/LeetCode-Sums/tree/master/0142-linked-list-cycle-ii) |
+| [0160-intersection-of-two-linked-lists](https://github.com/yashn035/LeetCode-Sums/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/yashn035/LeetCode-Sums/tree/master/0217-contains-duplicate) |
 | [0387-first-unique-character-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0387-first-unique-character-in-a-string) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/yashn035/LeetCode-Sums/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/yashn035/LeetCode-Sums/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashn035/LeetCode-Sums/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0151-reverse-words-in-a-string) |
+| [0160-intersection-of-two-linked-lists](https://github.com/yashn035/LeetCode-Sums/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashn035/LeetCode-Sums/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/yashn035/LeetCode-Sums/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/yashn035/LeetCode-Sums/tree/master/0283-move-zeroes) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0086-partition-list](https://github.com/yashn035/LeetCode-Sums/tree/master/0086-partition-list) |
 | [0141-linked-list-cycle](https://github.com/yashn035/LeetCode-Sums/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashn035/LeetCode-Sums/tree/master/0142-linked-list-cycle-ii) |
+| [0160-intersection-of-two-linked-lists](https://github.com/yashn035/LeetCode-Sums/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/yashn035/LeetCode-Sums/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/yashn035/LeetCode-Sums/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
