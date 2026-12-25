@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/yashn035/LeetCode-Sums/tree/master/0175-combine-two-tables) |
+| [0584-find-customer-referee](https://github.com/yashn035/LeetCode-Sums/tree/master/0584-find-customer-referee) |
 ## Simulation
 |  |
 | ------- |
