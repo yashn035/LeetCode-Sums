@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/yashn035/LeetCode-Sums/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yashn035/LeetCode-Sums/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/yashn035/LeetCode-Sums/tree/master/0217-contains-duplicate) |
+| [0383-ransom-note](https://github.com/yashn035/LeetCode-Sums/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0387-first-unique-character-in-a-string) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/yashn035/LeetCode-Sums/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/yashn035/LeetCode-Sums/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/yashn035/LeetCode-Sums/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/yashn035/LeetCode-Sums/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/yashn035/LeetCode-Sums/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/yashn035/LeetCode-Sums/tree/master/0443-string-compression) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/yashn035/LeetCode-Sums/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/yashn035/LeetCode-Sums/tree/master/0387-first-unique-character-in-a-string) |
 ## Database
 |  |
